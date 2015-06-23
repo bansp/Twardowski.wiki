@@ -21,6 +21,21 @@ W najbardziej typowym dokumencie TEI, po nagłówku następuje element `<text>`,
 
 Formalnym wymogiem "Guidelines" dotyczącym każdego nagłówka jest aby składał się on przynajmniej z elementu `<fileDesc>`, który z kolei musi zawierać element `<titleStmt>`, `<publicationStmt>` oraz `<sourceDesc>`.
 
+`<fileDesc>` to skrót dla "file description" -- oznacza miejsce, w którym musi się znaleźć opis danego dokumentu czy ogólniej obiektu w wersji cyfrowej. W naszym przypadku jest to opis pliku PDF, a nie samego dzieła Twardowskiego -- to jest szczególnie istotne gdy spojrzymy na pierwszy obligatoryjny element wewnątrz `<fileDesc>`, a mianowicie `<titleStmt>`.
+
+#### `<titleStmt>`
+Ten element podaje szeroko pojęte informacje tytułowe, a więc sam tytuł wersji elektronicznej (stąd afiks 'wydanie cyfrowe') oraz informacje o osobach i instytucjach odpowiedzialnych za powstanie tej wersji. Informacje o zakresie/rodzaju wkładu mogą być wyrażone albo za pomocą wyspecjalizowanych elementów typu `<author>` czy `<sponsor>`, albo za pomocą elementu `<respStmt>`, który pozwala na określenie dodatkowych ról. W tym przypadku wyróżniony został np. Autor oryginału dzieła. Warto zwrócić uwagę na jeszcze dwa szczegóły tego akurat elementu:
+
+            <respStmt>
+               <resp>autor oryginału</resp>
+               <name xml:id="KaTw">Kazimierz Twardowski</name>
+               <!-- tu należy dodać ref zewn.-->
+            </respStmt>
+
+Atrybut `@xml:id` nadaje identyfikator elementowi `<name>`. Późniejsze odwołania do Twardowskiego wewnątrz nagłówka będą używały atrybutu `@ref` o tej dokładnie wartości, aby podkreślić, że zbieżność imienia i nazwiska nie jest przypadkowa. Ten mechanizm pozwala na wyrażenie informacji o tożsamości danego elementu (a pośrednio i jego zawartości, a więc w tym przypadku nazwiska) w obrębie jednego pliku elektronicznego. Rodzi się jednak pytanie o to, jak upewnić się, że element `<name xml:id="KaTw">Kazimierz Twardowski</name>` z niniejszego nagłówka odnosi się do tej samej postaci co przykładowy element `<name xml:id="KazTwa">Kazimierz Twardowski</name>` z innego nagłówka. Tego typu tożsamość można wyrazić poprzez odwołanie się do zewnętrznej, oficjalnej listy/katalogu autorów, z jednoznacznym identyfikatorem. Najprościej byłoby do tego celu użyć atrybutów z przestrzeni `dcr` [13], a w szczególności `@dcr:ValueDatcat` -- o ile znalibyśmy jednoznaczny identyfikator Kazimierza Twardowskiego w jakimś ogólnie uznanym katalogu. W trakcie zajęć seminaryjnych pozostawiliśmy kwestię odnalezienia takiego katalogu nieokreślonej przyszłości.
+
+
+
 [1]: http://www.elv-akt.net/ 
 
 [2]: http://www.elv-akt.net/fichiers/archives/kazimierz_twardowski/publications/13_o_czynnosciach_i_wytworach.pdf 
