@@ -59,3 +59,5 @@ Atrybut `@xml:id` nadaje identyfikator elementowi `<name>`. Późniejsze odwoła
 [11]: http://www.teibyexample.org/
 
 [12]: http://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-facsimile.html
+
+[13]: http://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.datcat.html
