@@ -1,4 +1,6 @@
-# Wolnostojący nagłówek TEI („free-standing TEI header”) dla dzieła Kazimierza Twardowskiego „O czynnościach i wytworach”: opis zadania
+## Wolnostojący nagłówek TEI („free-standing TEI header”) dla dzieła Kazimierza Twardowskiego „O czynnościach i wytworach”
+
+### Opis zadania
 
 Nagłówek TEI („TEI header”) do wersji PDF dzieła „O czynnościach i wytworach” Kazimierza Twardowskiego jest zbiorem metadanych sporządzonym na potrzeby projektu e-LV (Archives Numériques de l’École de Lvov et de Varsovie), cf. [1]. Metadane zostały wyekstrahowane ze zbioru tagów Dublin Core towarzyszącemu skanowi [2] oraz bezpośrednio z pliku PDF w wersji z 9 marca 2015. Pierwsze wersje nagłówka zostały sporządzone przez dra Piotra Bańskiego w ramach seminarium DELab UW i Instytutu Filozofii UW “Humanistyka Cyfrowa – Projekty, Ludzie, Teoria” (3501-S-HUMCYFR-OG), koordynowanego przez prof. Wiolettę Miśkiewicz.
 
@@ -12,6 +14,8 @@ Sposób dostosowania TEI Lite na potrzeby sporządzenia schematu dla nagłówka,
 
 Zadanie zostało sfinansowane w ramach mikrograntu DELab.
 
+### Opis znakowania
+Nagłówek jest pierwszym elementem każdego opisu TEI, a więc należy szukać go na samym początku każdego dokumentu, najczęściej wewnątrz tagów <teiHeader> (czasem nagłówek może kryć się w elemencie <xi:include>, będącym praktycznie dyrektywą dla parsera XML, powodującą zastąpienie elementu <xi:include> inną, wskazaną zawartością -- przykład takiego użycia można znaleźć w opisie Narodowego Korpusu Języka Polskiego (NKJP): [9]).
 
 [1]: http://www.elv-akt.net/ 
 
@@ -28,3 +32,5 @@ Zadanie zostało sfinansowane w ramach mikrograntu DELab.
 [7]: https://listserv.brown.edu/archives/cgi-bin/wa?A2=tei-l;9892d91e.1502 
 
 [8]: https://listserv.brown.edu/archives/cgi-bin/wa?A2=tei-l;62152f9.1502 
+
+[9]: http://nlp.ipipan.waw.pl/TEI4NKJP/example_all_levels/text_structure.xml
