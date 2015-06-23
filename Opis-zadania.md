@@ -15,7 +15,11 @@ Sposób dostosowania TEI Lite na potrzeby sporządzenia schematu dla nagłówka,
 Zadanie zostało sfinansowane w ramach mikrograntu DELab.
 
 ### Opis znakowania
-Nagłówek jest pierwszym elementem każdego opisu TEI, a więc należy szukać go na samym początku każdego dokumentu, najczęściej wewnątrz tagów <teiHeader> (czasem nagłówek może kryć się w elemencie <xi:include>, będącym praktycznie dyrektywą dla parsera XML, powodującą zastąpienie elementu <xi:include> inną, wskazaną zawartością -- przykład takiego użycia można znaleźć w opisie Narodowego Korpusu Języka Polskiego (NKJP): [9]).
+Nagłówek jest pierwszym elementem każdego opisu TEI, a więc należy szukać go na samym początku każdego dokumentu, najczęściej wewnątrz tagów <teiHeader> (czasem nagłówek może kryć się w elemencie <xi:include>, będącym praktycznie dyrektywą dla parsera XML, skutkującą zastąpieniem elementu <xi:include> inną, wskazaną zawartością -- przykład takiego użycia można znaleźć w opisie Narodowego Korpusu Języka Polskiego (NKJP): [9]). Pełna dokumentacja nagłówka stanowi osobny rozdział "TEI Guidelines" [10]. Świetny opis dydaktyczny można znaleźć w serwisie "TEI by Example" [11].
+
+Po nagłówku, w najbardziej typowym dokumencie TEI, następuje element <text>, zawierający znakowany tekst danego utworu. W dokumencie tutaj opisywanym jest nieco inaczej -- nie zawiera on tekstowej postaci dzieła Twardowskiego, a jedynie odnośnik do jego wersji elektronicznej, w PDF. Stąd, zamiast <text>, używam elementu <[facsimile](http://www.tei-c.org/release/doc/tei-p5-doc/en/html/ref-facsimile.html)>, zawierającego element <media>, wskazujący na plik PDF oraz podający podstawowe informacje istotne dla znalezienia w systemie aplikacji odpowiedniej do obsługi tego typu plików (tzw. MIME type).
+
+Formalnym wymogiem "Guidelines" dotyczącym każdego nagłówka jest aby składał się on przynajmniej z elementu <fileDesc>, który z kolei musi zawierać element <titleStmt>, <publicationStmt> oraz <sourceDesc>.
 
 [1]: http://www.elv-akt.net/ 
 
@@ -34,3 +38,7 @@ Nagłówek jest pierwszym elementem każdego opisu TEI, a więc należy szukać 
 [8]: https://listserv.brown.edu/archives/cgi-bin/wa?A2=tei-l;62152f9.1502 
 
 [9]: http://nlp.ipipan.waw.pl/TEI4NKJP/example_all_levels/text_structure.xml
+
+[10]: http://www.tei-c.org/release/doc/tei-p5-doc/en/html/HD.html
+
+[11]: http://www.teibyexample.org/
